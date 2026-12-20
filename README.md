@@ -77,3 +77,59 @@ GeneWeaver has progressed from basic DNA sequence processing toward GPU-based se
 - Alignment scoring and ranking.
 - Performance monitoring dashboard.
 
+
+## Project Overview
+GeneWeaver is a Python-based project designed to analyze DNA sequences, identify matching regions, detect mismatches, and explore efficient sequence processing using GPU and distributed computing technologies.
+
+## Objectives
+- Process DNA sequences from input data.
+- Identify matching DNA regions.
+- Detect mismatches between sequences.
+- Calculate and rank alignment scores.
+- Explore GPU and distributed processing.
+
+## Technologies Used
+- Python
+- NumPy
+- BioPython
+- Numba CUDA
+- Dask
+- Git and GitHub
+
+## Project Modules
+- main.py – Main project entry point.
+- data_loader.py – Loads DNA input data.
+- genome_parser.py – Parses FASTA sequences.
+- chunking.py – Divides DNA sequences into chunks.
+- alignment.py – Performs sequence matching.
+- off_target.py – Detects mismatches.
+- benchmark.py – Measures processing performance.
+- sequence_validator.py – Validates DNA sequences.
+- alignment_score.py – Calculates alignment scores.
+- alignment_ranker.py – Ranks matching regions.
+- distributed_chunks.py – Divides DNA data for processing.
+- dask_processor.py – Processes chunks using Dask.
+- gpu_optimizer.py – Optimizes sequence comparison using NumPy.
+- dashboard.py – Displays processing progress.
+- test_integration.py – Tests module integration.
+
+## Working Process
+1. Load DNA sequences.
+2. Parse FASTA input.
+3. Validate DNA bases.
+4. Divide sequences into chunks.
+5. Perform sequence matching.
+6. Calculate and rank alignment scores.
+7. Explore GPU and distributed processing.
+8. Test and document the project.
+
+## Future Enhancements
+- Improve CUDA-based GPU acceleration.
+- Process larger genome datasets.
+- Improve alignment accuracy and performance.
+- Develop a graphical dashboard.
+
+## Conclusion
+GeneWeaver demonstrates DNA sequence processing and alignment using Python. It provides a foundation for exploring efficient DNA analysis through parallel and distributed computing.
+
+
